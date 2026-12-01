@@ -1,0 +1,132 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+body { background-color: #FFFFFF; color: #000000; }
+header { width: 95%; max-width: 1600px; margin: 30px auto; overflow: hidden; }
+#logo-header { float: left; width: 12%; }
+#logo-header img { width: 100%; height: auto; display: block; }
+nav { float: right; width: 85%; margin-top: 65px; }
+nav ul { list-style-type: none; text-align: right; }
+nav ul li { display: inline-block; margin: 0 5px; }
+nav ul li a { text-decoration: none; color: #000000; font-size: 18px; font-weight: 400; padding: 10px 25px; border-radius: 30px; transition: all 0.3s ease; }
+nav ul li a:hover, nav ul li a.activo { background: linear-gradient(to right, #B0B0B0, #333333); color: #FFFFFF; }
+
+#banner-presentacion { width: 95%; max-width: 1500px; margin: 80px auto 80px auto; overflow: hidden; }
+#texto-portafolio { float: left; width: 48%; text-align: center; }
+#foto-carlos { float: right; width: 48%; text-align: center; }
+#texto-portafolio img, #foto-carlos img { width: 100%; height: auto; }
+
+#descripcion-perfil { width: 75%; max-width: 1000px; margin: 0 auto 80px auto; text-align: center; }
+#descripcion-perfil h1 { font-size: 36px; font-weight: 400; letter-spacing: 2px; margin-bottom: 5px; }
+#descripcion-perfil h2 { font-size: 18px; font-weight: 300; color: #FF8C00; margin-bottom: 35px; letter-spacing: 1px; }
+#descripcion-perfil p { font-size: 18px; line-height: 1.8; color: #555555; margin-bottom: 20px; }
+
+#contenedor-trayectoria { width: 95%; max-width: 1500px; margin: 50px auto 80px auto; overflow: hidden; }
+#trayectoria-imagen { float: left; width: 50%; text-align: center; }
+#trayectoria-imagen img { width: 100%; max-width: 750px; height: auto; transition: transform 0.5s ease; }
+#trayectoria-imagen img:hover { transform: scale(1.05) rotate(-2deg); }
+
+#trayectoria-texto { float: right; width: 48%; padding-right: 2%; text-align: left; }
+#trayectoria-texto h1 { font-size: 32px; font-weight: bold; color: #000000; margin: 30px 0 15px 0; letter-spacing: 1px; }
+#trayectoria-texto h1:first-child { margin-top: 0; }
+#trayectoria-texto p { font-size: 16px; line-height: 1.6; color: #333333; margin-bottom: 20px; }
+.bloque-estudios p { margin-bottom: 15px; }
+
+#skills-imagen { margin-top: 30px; }
+#skills-imagen img { width: 100%; max-width: 750px; height: auto; }
+--------------------------------
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+body { background: #FFFFFF; color: #000000; }
+
+/* CABECERA */
+header { width: 95%; max-width: 1600px; margin: 30px auto; overflow: hidden; }
+#logo-header { float: left; width: 12%; }
+#logo-header img { width: 100%; height: auto; display: block; }
+nav { float: right; width: 85%; margin-top: 65px; text-align: right; }
+nav ul { list-style: none; }
+nav li { display: inline-block; margin: 0 5px; }
+nav a { text-decoration: none; color: #000; font-size: 18px; padding: 10px 25px; border-radius: 30px; transition: all 0.3s ease; }
+nav a:hover, nav a.activo { background: linear-gradient(to right, #B0B0B0, #333); color: #FFF; }
+
+/* CONTENEDORES */
+#banner-presentacion, #contenedor-trayectoria { width: 95%; max-width: 1500px; margin: 80px auto; overflow: hidden; }
+#texto-portafolio, #trayectoria-imagen { float: left; text-align: center; }
+#foto-carlos, #trayectoria-texto { float: right; }
+#texto-portafolio, #foto-carlos { width: 48%; text-align: center; }
+#texto-portafolio img, #foto-carlos img { width: 100%; height: auto; }
+
+/* INDEX */
+#descripcion-perfil { width: 75%; max-width: 1000px; margin: 0 auto 80px auto; text-align: center; }
+#descripcion-perfil h1 { font-size: 36px; font-weight: 400; letter-spacing: 2px; margin-bottom: 5px; }
+#descripcion-perfil h2 { font-size: 18px; font-weight: 300; color: #FF8C00; margin-bottom: 35px; letter-spacing: 1px; }
+#descripcion-perfil p { font-size: 18px; line-height: 1.8; color: #555; margin-bottom: 20px; }
+
+/* TRAYECTORIA */
+#trayectoria-imagen { width: 52%; } 
+#trayectoria-texto { width: 45%; padding-right: 2%; text-align: left; }
+#trayectoria-imagen img { width: 100%; max-width: 850px; height: auto; transition: transform 0.5s ease; }
+#trayectoria-imagen img:hover { transform: scale(1.05) rotate(-2deg); }
+#trayectoria-texto h1 { font-size: 32px; margin: 30px 0 15px; letter-spacing: 1px; }
+#trayectoria-texto h1:first-child { margin-top: 0; }
+#trayectoria-texto p { font-size: 16px; line-height: 1.6; color: #333; margin-bottom: 20px; }
+.bloque-estudios p { margin-bottom: 15px; }
+#skills-imagen { margin-top: 30px; }
+#skills-imagen img { width: 100%; max-width: 750px; height: auto; }
+
+--------------------------------proyectos
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+body { background-color: #FFFFFF; color: #000000; }
+
+header { width: 95%; max-width: 1600px; margin: 30px auto; overflow: hidden; }
+#logo-header { float: left; width: 12%; }
+#logo-header img { width: 100%; height: auto; display: block; }
+nav { float: right; width: 85%; margin-top: 65px; }
+nav ul { list-style-type: none; text-align: right; }
+nav ul li { display: inline-block; margin: 0 5px; }
+nav ul li a { text-decoration: none; color: #000000; font-size: 18px; font-weight: 400; padding: 10px 25px; border-radius: 30px; transition: all 0.3s ease; }
+nav ul li a:hover, nav ul li a.activo { background: linear-gradient(to right, #B0B0B0, #333333); color: #FFFFFF; }
+
+#banner-presentacion { width: 95%; max-width: 1500px; margin: 80px auto 80px auto; overflow: hidden; }
+#texto-portafolio { float: left; width: 48%; text-align: center; }
+#foto-carlos { float: right; width: 48%; text-align: center; }
+#texto-portafolio img, #foto-carlos img { width: 100%; height: auto; }
+
+#descripcion-perfil { width: 75%; max-width: 1000px; margin: 0 auto 80px auto; text-align: center; }
+#descripcion-perfil h1 { font-size: 36px; font-weight: 400; letter-spacing: 2px; margin-bottom: 5px; }
+#descripcion-perfil h2 { font-size: 18px; font-weight: 300; color: #FF8C00; margin-bottom: 35px; letter-spacing: 1px; }
+#descripcion-perfil p { font-size: 18px; line-height: 1.8; color: #555555; margin-bottom: 20px; }
+
+#contenedor-trayectoria { width: 95%; max-width: 1500px; margin: 50px auto 80px auto; overflow: hidden; }
+#trayectoria-imagen { float: left; width: 50%; text-align: center; }
+#trayectoria-imagen img { width: 100%; max-width: 750px; height: auto; transition: transform 0.5s ease; }
+#trayectoria-imagen img:hover { transform: scale(1.05) rotate(-2deg); }
+#trayectoria-texto { float: right; width: 48%; padding-right: 2%; text-align: left; }
+#trayectoria-texto h1 { font-size: 32px; font-weight: bold; color: #000000; margin: 30px 0 15px 0; letter-spacing: 1px; }
+#trayectoria-texto h1:first-child { margin-top: 0; }
+#trayectoria-texto p { font-size: 16px; line-height: 1.6; color: #333333; margin-bottom: 20px; }
+.bloque-estudios p { margin-bottom: 15px; }
+#skills-imagen { margin-top: 30px; }
+#skills-imagen img { width: 100%; max-width: 750px; height: auto; }
+
+#titulo-proyectos { width: 95%; max-width: 1500px; margin: 40px auto 20px auto; }
+#titulo-proyectos h1 { font-size: 40px; font-weight: bold; color: #000000; line-height: 0.9; letter-spacing: -1px; }
+.contenedor-proyecto { width: 95%; max-width: 1500px; margin: 0 auto 80px auto; }
+.banner-negro { background-color: #000000; color: #FFFFFF; padding: 40px 5%; overflow: hidden; }
+.logo-proyecto { float: left; width: 25%; }
+.logo-proyecto img { width: 100%; max-width: 320px; height: auto; display: block; margin: 0 auto; }
+.texto-proyecto { float: right; width: 70%; padding-top: 45px; }
+.texto-proyecto p { font-size: 16px; line-height: 1.6; color: #FFFFFF; margin-bottom: 20px; font-weight: 300; }
+.galeria-proyecto { width: 100%; margin-top: 0; }
+.galeria-proyecto img { width: 100%; height: auto; display: block; }
+
+--------------------------------Contacto
+
+#contenedor-contacto { width: 95%; max-width: 1200px; margin: 80px auto; text-align: center; }
+#contenedor-contacto h1 { font-size: 40px; font-weight: bold; color: #000000; margin-bottom: 80px; text-align: left; padding-left: 2%; }
+.redes-grid { width: 100%; margin-bottom: 100px; }
+.red-item { float: left; width: 33.33%; text-align: center; }
+.red-item a img { width: 100%; max-width: 250px; height: auto; margin-bottom: 25px; transition: transform 0.3s ease; }
+.red-item a img:hover { transform: scale(1.1); }
+.titulo-red { font-size: 20px; font-weight: bold; color: #000000; margin-bottom: 10px; }
+.dato-red { font-size: 22px; font-weight: bold; color: #000000; }
+#logo-inferior { width: 100%; text-align: center; margin-top: 50px; }
+#logo-inferior img { width: 100%; max-width: 300px; height: auto; }
